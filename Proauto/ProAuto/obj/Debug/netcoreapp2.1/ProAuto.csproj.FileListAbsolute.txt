@@ -1,0 +1,14 @@
+C:\projetos\Proauto\ProAuto\bin\Debug\netcoreapp2.1\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+C:\projetos\Proauto\ProAuto\bin\Debug\netcoreapp2.1\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+C:\projetos\Proauto\ProAuto\bin\Debug\netcoreapp2.1\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+C:\projetos\Proauto\ProAuto\bin\Debug\netcoreapp2.1\ProAuto.deps.json
+C:\projetos\Proauto\ProAuto\bin\Debug\netcoreapp2.1\ProAuto.runtimeconfig.json
+C:\projetos\Proauto\ProAuto\bin\Debug\netcoreapp2.1\ProAuto.runtimeconfig.dev.json
+C:\projetos\Proauto\ProAuto\bin\Debug\netcoreapp2.1\ProAuto.dll
+C:\projetos\Proauto\ProAuto\obj\Debug\netcoreapp2.1\ProAuto.csprojAssemblyReference.cache
+C:\projetos\Proauto\ProAuto\obj\Debug\netcoreapp2.1\ProAuto.csproj.CoreCompileInputs.cache
+C:\projetos\Proauto\ProAuto\obj\Debug\netcoreapp2.1\ProAuto.AssemblyInfoInputs.cache
+C:\projetos\Proauto\ProAuto\obj\Debug\netcoreapp2.1\ProAuto.AssemblyInfo.cs
+C:\projetos\Proauto\ProAuto\bin\Debug\netcoreapp2.1\ProAuto.pdb
+C:\projetos\Proauto\ProAuto\obj\Debug\netcoreapp2.1\ProAuto.dll
+C:\projetos\Proauto\ProAuto\obj\Debug\netcoreapp2.1\ProAuto.pdb

@@ -1,0 +1,14 @@
+C:\projetos\CESA\Cesa\CESA\bin\Debug\netcoreapp2.2\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+C:\projetos\CESA\Cesa\CESA\bin\Debug\netcoreapp2.2\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+C:\projetos\CESA\Cesa\CESA\bin\Debug\netcoreapp2.2\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+C:\projetos\CESA\Cesa\CESA\bin\Debug\netcoreapp2.2\chromedriver.exe
+C:\projetos\CESA\Cesa\CESA\bin\Debug\netcoreapp2.2\CESA.deps.json
+C:\projetos\CESA\Cesa\CESA\bin\Debug\netcoreapp2.2\CESA.runtimeconfig.json
+C:\projetos\CESA\Cesa\CESA\bin\Debug\netcoreapp2.2\CESA.runtimeconfig.dev.json
+C:\projetos\CESA\Cesa\CESA\bin\Debug\netcoreapp2.2\CESA.dll
+C:\projetos\CESA\Cesa\CESA\bin\Debug\netcoreapp2.2\CESA.pdb
+C:\projetos\CESA\Cesa\CESA\obj\Debug\netcoreapp2.2\CESA.csproj.CoreCompileInputs.cache
+C:\projetos\CESA\Cesa\CESA\obj\Debug\netcoreapp2.2\CESA.AssemblyInfoInputs.cache
+C:\projetos\CESA\Cesa\CESA\obj\Debug\netcoreapp2.2\CESA.AssemblyInfo.cs
+C:\projetos\CESA\Cesa\CESA\obj\Debug\netcoreapp2.2\CESA.dll
+C:\projetos\CESA\Cesa\CESA\obj\Debug\netcoreapp2.2\CESA.pdb

@@ -1,0 +1,42 @@
+C:\Users\ailson.souza\Documents\CESA\CESA\obj\Debug\netcoreapp2.1\CESA.csprojAssemblyReference.cache
+C:\Users\ailson.souza\Documents\CESA\CESA\obj\Debug\netcoreapp2.1\CESA.csproj.CoreCompileInputs.cache
+C:\Users\ailson.souza\Documents\CESA\CESA\obj\Debug\netcoreapp2.1\CESA.AssemblyInfoInputs.cache
+C:\Users\ailson.souza\Documents\CESA\CESA\obj\Debug\netcoreapp2.1\CESA.AssemblyInfo.cs
+C:\Users\ailson.souza\Documents\CESA\CESA\bin\Debug\netcoreapp2.1\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+C:\Users\ailson.souza\Documents\CESA\CESA\bin\Debug\netcoreapp2.1\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+C:\Users\ailson.souza\Documents\CESA\CESA\bin\Debug\netcoreapp2.1\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+C:\Users\ailson.souza\Documents\CESA\CESA\bin\Debug\netcoreapp2.1\CESA.deps.json
+C:\Users\ailson.souza\Documents\CESA\CESA\bin\Debug\netcoreapp2.1\CESA.runtimeconfig.json
+C:\Users\ailson.souza\Documents\CESA\CESA\bin\Debug\netcoreapp2.1\CESA.runtimeconfig.dev.json
+C:\Users\ailson.souza\Documents\CESA\CESA\bin\Debug\netcoreapp2.1\CESA.dll
+C:\Users\ailson.souza\Documents\CESA\CESA\bin\Debug\netcoreapp2.1\CESA.pdb
+C:\Users\ailson.souza\Documents\CESA\CESA\obj\Debug\netcoreapp2.1\CESA.dll
+C:\Users\ailson.souza\Documents\CESA\CESA\obj\Debug\netcoreapp2.1\CESA.pdb
+C:\Users\andre.carvalho\Desktop\Projeto ailson\CESA\bin\Debug\netcoreapp2.1\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+C:\Users\andre.carvalho\Desktop\Projeto ailson\CESA\bin\Debug\netcoreapp2.1\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+C:\Users\andre.carvalho\Desktop\Projeto ailson\CESA\bin\Debug\netcoreapp2.1\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+C:\Users\andre.carvalho\Desktop\Projeto ailson\CESA\bin\Debug\netcoreapp2.1\testhost.exe
+C:\Users\andre.carvalho\Desktop\Projeto ailson\CESA\bin\Debug\netcoreapp2.1\testhost.dll
+C:\Users\andre.carvalho\Desktop\Projeto ailson\CESA\bin\Debug\netcoreapp2.1\CESA.deps.json
+C:\Users\andre.carvalho\Desktop\Projeto ailson\CESA\bin\Debug\netcoreapp2.1\CESA.runtimeconfig.json
+C:\Users\andre.carvalho\Desktop\Projeto ailson\CESA\bin\Debug\netcoreapp2.1\CESA.runtimeconfig.dev.json
+C:\Users\andre.carvalho\Desktop\Projeto ailson\CESA\bin\Debug\netcoreapp2.1\CESA.dll
+C:\Users\andre.carvalho\Desktop\Projeto ailson\CESA\bin\Debug\netcoreapp2.1\CESA.pdb
+C:\Users\andre.carvalho\Desktop\Projeto ailson\CESA\obj\Debug\netcoreapp2.1\CESA.AssemblyInfoInputs.cache
+C:\Users\andre.carvalho\Desktop\Projeto ailson\CESA\obj\Debug\netcoreapp2.1\CESA.AssemblyInfo.cs
+C:\Users\andre.carvalho\Desktop\Projeto ailson\CESA\obj\Debug\netcoreapp2.1\CESA.dll
+C:\Users\andre.carvalho\Desktop\Projeto ailson\CESA\obj\Debug\netcoreapp2.1\CESA.pdb
+C:\Users\andre.carvalho\Desktop\Projeto ailson\CESA\obj\Debug\netcoreapp2.1\CESA.csprojAssemblyReference.cache
+C:\projetos\CESA\CESA\CESA\bin\Debug\netcoreapp2.1\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+C:\projetos\CESA\CESA\CESA\bin\Debug\netcoreapp2.1\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+C:\projetos\CESA\CESA\CESA\bin\Debug\netcoreapp2.1\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+C:\projetos\CESA\CESA\CESA\bin\Debug\netcoreapp2.1\CESA.deps.json
+C:\projetos\CESA\CESA\CESA\bin\Debug\netcoreapp2.1\CESA.runtimeconfig.json
+C:\projetos\CESA\CESA\CESA\bin\Debug\netcoreapp2.1\CESA.runtimeconfig.dev.json
+C:\projetos\CESA\CESA\CESA\bin\Debug\netcoreapp2.1\CESA.dll
+C:\projetos\CESA\CESA\CESA\bin\Debug\netcoreapp2.1\CESA.pdb
+C:\projetos\CESA\CESA\CESA\obj\Debug\netcoreapp2.1\CESA.csprojAssemblyReference.cache
+C:\projetos\CESA\CESA\CESA\obj\Debug\netcoreapp2.1\CESA.AssemblyInfoInputs.cache
+C:\projetos\CESA\CESA\CESA\obj\Debug\netcoreapp2.1\CESA.AssemblyInfo.cs
+C:\projetos\CESA\CESA\CESA\obj\Debug\netcoreapp2.1\CESA.dll
+C:\projetos\CESA\CESA\CESA\obj\Debug\netcoreapp2.1\CESA.pdb
